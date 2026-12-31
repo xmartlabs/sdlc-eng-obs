@@ -57,3 +57,7 @@ engobs uninstall
 
 Backend operation (collector, storage, dashboards, LiteLLM, auth) lives in the `ai-gateway`
 repository.
+
+## License
+
+[MIT](LICENSE)
